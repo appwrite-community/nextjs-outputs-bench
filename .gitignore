@@ -6,3 +6,5 @@ node_modules/
 
 # Bun
 bun.lockb
+
+.DS_Store
