@@ -1,0 +1,48 @@
+================================================================================
+Next.js Output Mode Benchmark Report
+================================================================================
+
+Generated: 2025-11-18T22:48:56.831Z
+
+1. no-deps-default
+--------------------------------------------------------------------------------
+   .next size:             5.67 MB
+   node_modules size:      425.75 MB
+   Total deployment size:  431.42 MB
+
+2. no-deps-standalone
+--------------------------------------------------------------------------------
+   .next size:             63.55 MB
+   node_modules size:      N/A
+   Total deployment size:  57.84 MB
+
+3. heavy-deps-default
+--------------------------------------------------------------------------------
+   .next size:             5.67 MB
+   node_modules size:      706.80 MB
+   Total deployment size:  712.48 MB
+
+4. heavy-deps-standalone
+--------------------------------------------------------------------------------
+   .next size:             63.55 MB
+   node_modules size:      N/A
+   Total deployment size:  57.84 MB
+
+================================================================================
+Summary
+================================================================================
+
+No Deps - Default vs Standalone:
+  Default (.next + node_modules):  431.42 MB
+  Standalone:                      57.84 MB
+  Difference:                      -382548 KB
+
+Heavy Deps - Default vs Standalone:
+  Default (.next + node_modules):  712.48 MB
+  Standalone:                      57.84 MB
+  Difference:                      -670352 KB
+
+Impact of Dependencies:
+  Default mode:    281.06 MB increase
+  Standalone mode: 0 KB increase
+

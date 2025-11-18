@@ -1,0 +1,12 @@
+{
+  "name": "next-output-bench",
+  "version": "1.0.0",
+  "description": "Benchmark script for Next.js output modes",
+  "type": "module",
+  "scripts": {
+    "benchmark": "bun run benchmark.js"
+  },
+  "keywords": ["nextjs", "benchmark", "standalone"],
+  "author": "",
+  "license": "MIT"
+}

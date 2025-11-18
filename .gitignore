@@ -1,0 +1,8 @@
+# Benchmark artifacts
+temp/
+
+# Dependencies
+node_modules/
+
+# Bun
+bun.lockb
